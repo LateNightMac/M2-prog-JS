@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+// Start array (string, number, boolean, object, array)
+let arr = ["appel", 10, true, { naam: "Jan" }, [1, 2, 3]];
+
+console.log("Start:", arr);
+
+// Array length
+console.log("length:", arr.length);
+console.log(arr);
+
+// Array toString()
+console.log("toString:", arr.toString());
+console.log(arr);
+
+// Array at()
+console.log("at(1):", arr.at(1));
+console.log(arr);
+
+// Array join()
+console.log("join(' - '):", arr.join(" - "));
+console.log(arr);
+
+// Array pop()
+console.log("pop:", arr.pop());
+console.log(arr);
+
+// Array push()
+console.log("push:", arr.push("nieuw"));
+console.log(arr);
+
+// Array shift()
+console.log("shift:", arr.shift());
+console.log(arr);
+
+// Array unshift()
+console.log("unshift:", arr.unshift("eerste"));
+console.log(arr);
+
+// Array delete (operator, geen echte method)
+delete arr[1];
+console.log("delete index 1:");
+console.log(arr);
+
+// Array concat()
+let arr2 = ["extra", 99];
+let concatResult = arr.concat(arr2);
+console.log("concat result:", concatResult);
+console.log("origineel:", arr);
+
+// Array copyWithin()
+let copyArr = [...arr];
+copyArr.copyWithin(0, 2);
+console.log("copyWithin:", copyArr);
+
+// Array flat()
+let flatArr = [1, [2, [3, 4]]];
+console.log("flat:", flatArr.flat(2));
+
+// Array splice()
+let spliceArr = [...arr];
+console.log("splice removed:", spliceArr.splice(1, 1, "vervangen"));
+console.log("na splice:", spliceArr);
+
+// Array toSpliced()
+let toSplicedArr = arr.toSpliced(1, 1, "nieuw");
+console.log("toSpliced result:", toSplicedArr);
+console.log("origineel:", arr);
+
+// Array slice()
+console.log("slice(1,3):", arr.slice(1, 3));
+console.log(arr);
+
+// Array indexOf()
+console.log("indexOf(true):", arr.indexOf(true));
+
+// Array lastIndexOf()
+arr.push(true);
+console.log("lastIndexOf(true):", arr.lastIndexOf(true));
+console.log(arr);
+
+// Array includes()
+console.log("includes(10):", arr.includes(10));
+
+// Array sort()
+let sortArr = [3, 1, 10, 5];
+sortArr.sort((a, b) => a - b);
+console.log("sort:", sortArr);
+
+// Array reverse()
+sortArr.reverse();
+console.log("reverse:", sortArr);
+
+    
+</script>
+</html>
